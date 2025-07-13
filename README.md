@@ -1,6 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# PreConsult
+
+## Requirements
+
+- Use Next.js, React MUI, TypeScript.
+- It will have an initial Question, “ I would like to ask you some questions before you visit the doctor. Do you agree?
+  - Show Yes or No button.
+  - If yes, continue next question
+  - If No, write "I understand. Please let me know when you're ready to begin."
+- Then ask three question one by one, and save the response via state.
+  - What is your name?
+  - What is your Date of birth(dd/mm/yyyy)?
+  - What is your gender?
+- Ask 5 Random questions from the fixed 10 questions. (medical-related) ( which basically replicates the AI question )
+  - Save these 5 questions and user answer in a state
+- When all of these questions are done mock an api call to save.
+  - where you send Username, Dob, Gender ( as patient context )
+  - Send as UserResponse for the 5 questions and answer.
+  - And show user msg "Thank you for your time. Your responses have been securely stored and will be reviewed by your doctor"
+
+## Evaluation Criteria
+
+- Code Quality - Clean, readable code with proper organization and naming
+- Technical Implementation - Correct use of required technologies (Next.js, React MUI, TypeScript)
+- UI Implementation - Proper use of MUI components
+- Functionality - All required features work correctly without bugs
 
 ## Getting Started
+
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
 
 First, run the development server:
 

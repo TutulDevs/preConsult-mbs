@@ -59,7 +59,9 @@ export default function Home() {
 
       <footer>
         <Typography textAlign={"center"}>
-          <Link href={"/"}>Source Code</Link>
+          <Link href={"https://github.com/TutulDevs/preConsult-mbs"}>
+            Source Code
+          </Link>
         </Typography>
       </footer>
     </>
